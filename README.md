@@ -6,6 +6,18 @@ Desktopová aplikácia na slovenský komiksový lettering. Kliknite medzi písme
 
 Profily vychádzajú zo sérií *Výprava za vtákom času* a *Majstri chmeľu* a z denníka *Carnet de Voyage*. Mená označujú predlohy. Pri francúzskych albumoch sa autorstvo letteringu nepodarilo overiť.
 
+## Originál a slovenská sadzba
+
+Vľavo je francúzsky originál, vpravo slovenský text vykreslený aplikáciou. Obe verzie zobrazujú rovnaký výrez v rovnakej mierke.
+
+**Výprava za vtákom času** · *L’Ami Javin* (Dargaud, 1998), s. 10
+
+![Hranatá bublina s pozvaním pre Bragona vo francúzštine a slovenčine](ukazky/loisel-fr-sk.png)
+
+**Majstri chmeľu** · *Charles, 1854* (Glénat, 1992), s. 10
+
+![Oválna bublina s poznámkou o drevorubačovi a plavcovi vo francúzštine a slovenčine](ukazky/valles-fr-sk.png)
+
 ## Spustenie
 
 Použite Python 3.11 alebo 3.12 s Tkinterom. V priečinku projektu spustite
