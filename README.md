@@ -8,7 +8,7 @@ Profily vychádzajú zo sérií *Výprava za vtákom času* a *Majstri chmeľu* 
 
 ## Originál a slovenská sadzba
 
-Vľavo je francúzsky originál, vpravo slovenský text vykreslený aplikáciou. Obe verzie zobrazujú rovnaký výrez v rovnakej mierke.
+Vľavo je pôvodný lettering, vpravo slovenská sadzba v rovnakej mierke. Prvé dve ukážky sú z francúzskych komiksov, tretia z anglicky písaného cestovného denníka.
 
 **Výprava za vtákom času** · *L’Ami Javin* (Dargaud, 1998), s. 10
 
@@ -17,6 +17,10 @@ Vľavo je francúzsky originál, vpravo slovenský text vykreslený aplikáciou.
 **Majstri chmeľu** · *Charles, 1854* (Glénat, 1992), s. 10
 
 ![Oválna bublina s poznámkou o drevorubačovi a plavcovi vo francúzštine a slovenčine](ukazky/valles-fr-sk.png)
+
+**Craig Thompson** · *Carnet de Voyage* (Top Shelf Productions, 2004), s. 9
+
+![Prvá veta denníkového zápisu v anglickom origináli a v slovenskej sadzbe V7](ukazky/thompson-en-sk.png)
 
 ## Spustenie
 
