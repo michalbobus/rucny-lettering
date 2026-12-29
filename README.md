@@ -1,0 +1,28 @@
+# Ručný lettering
+
+Desktopová aplikácia na slovenský komiksový lettering. Kliknite medzi písmená a píšte priamo vo výslednom rukopise. Písmená menia tvar, sklon aj rozstupy podľa susedných znakov. Rovnaký text si môžete vyskúšať vo viacerých štýloch.
+
+![Tá istá veta v troch rukopisoch](ukazky/rukopisy.png)
+
+Profily vychádzajú zo sérií *Výprava za vtákom času* a *Majstri chmeľu* a z denníka *Carnet de Voyage*. Mená označujú predlohy. Pri francúzskych albumoch sa autorstvo letteringu nepodarilo overiť.
+
+## Spustenie
+
+Použite Python 3.11 alebo 3.12 s Tkinterom. V priečinku projektu spustite
+
+```sh
+python -m pip install -r requirements.txt
+python app.py
+```
+
+Vo Windows môžete po inštalácii použiť aj **Spustit.cmd**. Aplikácia pracuje lokálne. Zdrojové komiksy nie sú súčasťou repozitára.
+
+## Vyskúšajte si sadzbu
+
+1. Vyberte profil a album. Kliknite do ukážky alebo stlačte **Ctrl+A** v texte a napíšte vlastnú vetu.
+2. Zvoľte **Vyskúšať na bublinách** alebo otvorte vlastný obrázok či CBZ cez **Otvoriť v editore**.
+3. Potiahnutím označte priestor pre text. **F2** zobrazí originál, **Ctrl+E** exportuje stranu. Tlačidlo **Vrstva PNG** uloží iba písmo na priehľadnom pozadí.
+
+![Skúšobný dialóg s dvoma štýlmi sadzby](ukazky/dialog.png)
+
+Na dávkový export troch ukážok použite `python app.py batch ukazky/davka.json Export`. V [ukážkovom JSON](ukazky/davka.json) môžete zmeniť text, veľkosť aj variant rukopisu (`seed`).

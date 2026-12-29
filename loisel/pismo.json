@@ -1,0 +1,44 @@
+{
+  "id": "loisel",
+  "author": "Régis Loisel",
+  "title": "La Quête de l’Oiseau du Temps   /   Výprava za vtákom času",
+  "info": "Serge Le Tendre a Régis Loisel  ·  Dargaud  ·  Avant la Quête  ·  albumy 5 – 12\nVzorka z L’Ami Javin. Kresba Dominique Lidwine, farby a réžia Régis Loisel. Lettering v tiráži neurčený.",
+  "slant": 0,
+  "engine": "caps",
+  "order": 0,
+  "albums": [
+    {
+      "name": "05    L’Ami Javin   ·   1998",
+      "credit": "Kresba   ·   Dominique Lidwine     /     Avant la Quête 1"
+    },
+    {
+      "name": "06    Le Grimoire des dieux   ·   2007",
+      "credit": "Kresba   ·   Mohamed Aouamri     /     Avant la Quête 2"
+    },
+    {
+      "name": "07    La Voie du Rige   ·   2010",
+      "credit": "Kresba   ·   Vincent Mallié     /     Avant la Quête 3"
+    },
+    {
+      "name": "08    Le Chevalier Bragon   ·   2013",
+      "credit": "Kresba   ·   Vincent Mallié     /     Avant la Quête 4"
+    },
+    {
+      "name": "09    L’Emprise   ·   2017",
+      "credit": "Kresba   ·   David Etien     /     Avant la Quête 5"
+    },
+    {
+      "name": "10    Kryll   ·   2020",
+      "credit": "Kresba   ·   David Etien     /     Avant la Quête 6"
+    },
+    {
+      "name": "11    Folle Graine   ·   2022",
+      "credit": "Kresba   ·   David Etien     /     Avant la Quête 7"
+    },
+    {
+      "name": "12    L’Omégon   ·   2024",
+      "credit": "Kresba   ·   Vincent Mallié     /     Avant la Quête 8"
+    }
+  ],
+  "note": "Ukážky vlastnej sadzby"
+}

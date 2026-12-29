@@ -1,0 +1,44 @@
+{
+  "id": "valles",
+  "author": "Francis Vallès",
+  "title": "Les Maîtres de l’Orge   /   Majstri chmeľu",
+  "info": "Jean Van Hamme  ·  kresba Francis Vallès  ·  Glénat  ·  albumy 1 – 8\nVzorka z Charles, 1854. Farby Marie-Paule Alluard. Lettering v tiráži neurčený.",
+  "slant": 0.39,
+  "engine": "caps",
+  "order": 1,
+  "albums": [
+    {
+      "name": "01    Charles, 1854   ·   1992",
+      "credit": "Kresba   ·   Francis Vallès     /     Majstri chmeľu"
+    },
+    {
+      "name": "02    Margrit, 1886   ·   1993",
+      "credit": "Kresba   ·   Francis Vallès     /     Majstri chmeľu"
+    },
+    {
+      "name": "03    Adrien, 1917   ·   1994",
+      "credit": "Kresba   ·   Francis Vallès     /     Majstri chmeľu"
+    },
+    {
+      "name": "04    Noël, 1932   ·   1995",
+      "credit": "Kresba   ·   Francis Vallès     /     Majstri chmeľu"
+    },
+    {
+      "name": "05    Julienne, 1950   ·   1996",
+      "credit": "Kresba   ·   Francis Vallès     /     Majstri chmeľu"
+    },
+    {
+      "name": "06    Jay, 1973   ·   1997",
+      "credit": "Kresba   ·   Francis Vallès     /     Majstri chmeľu"
+    },
+    {
+      "name": "07    Frank, 1997   ·   1998",
+      "credit": "Kresba   ·   Francis Vallès     /     Majstri chmeľu"
+    },
+    {
+      "name": "08    Les Steenfort   ·   1999",
+      "credit": "Kresba   ·   Francis Vallès     /     Majstri chmeľu"
+    }
+  ],
+  "note": "Ukážky vlastnej sadzby"
+}

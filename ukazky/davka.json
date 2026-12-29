@@ -1,0 +1,24 @@
+[
+  {
+    "id": "loisel",
+    "text": "Dážď už prestal.\nPoďme!",
+    "seed": 29,
+    "size": 42,
+    "album": 0,
+    "rytmus": true
+  },
+  {
+    "id": "valles",
+    "text": "Dážď už prestal.\nPoďme!",
+    "seed": 29,
+    "size": 42,
+    "album": 0,
+    "rytmus": true
+  },
+  {
+    "id": "craig",
+    "text": "Dážď už prestal.\nPoďme!",
+    "seed": 29,
+    "size": 42
+  }
+]
