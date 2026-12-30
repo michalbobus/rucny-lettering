@@ -35,7 +35,7 @@ def shortcut(path):
 
 def register():
     for file in (EXE, ICON, START / 'Lettering.VisualElementsManifest.xml',
-                 START / 'Tile150.png', START / 'Tile310.png'):
+                 START / 'LetteringSmall.png', START / 'LetteringMedium.png'):
         if not file.is_file():
             raise FileNotFoundError(file)
     programs = Path(shell.SHGetFolderPath(0, shellcon.CSIDL_PROGRAMS, None, 0))
