@@ -37,6 +37,7 @@ def dot_profile(path):
     if p.name=='vzorky.npz':
         import json
         meta=p.parent/'pismo.json'
+        if not meta.exists():meta=p.parent/'profil.json'
         if meta.exists() and json.loads(meta.read_text('utf-8-sig')).get('id')=='valles':
             return (2.05,5.4,.35)
     return None
@@ -47,6 +48,8 @@ def dot_shape(profile,k):
 
 class Capitals:
     def __init__(self,path,slant):
+        import dlzne
+        self.key=dlzne.profile(path)
         self.slant=slant
         self.dot=dot_profile(path)
         self.bank={}
@@ -83,6 +86,14 @@ class Capitals:
                                    -8,0,360,255,-1,cv.LINE_AA,4)
                     for m in acc:
                         if m not in marks:raise ValueError('Chýba diakritika '+letter)
+                        import dlzne
+                        if m=='\u0301' and not dlzne.settings.get('legacy'):
+                            xs=np.where(buf>95)[1]
+                            center=(xs.min()+xs.max())*.5
+                            pts=dlzne.axis(self.key,base,last.get(base,0),center-5*self.slant,pad-5)
+                            cv.polylines(buf,[np.rint(pts*16).astype(np.int32)],False,255,2 if not self.slant else 3,cv.LINE_AA,4)
+                            for _ in range(4):r.random()
+                            continue
                         stroke(buf,marks[m],10+w/2,pad,r,2 if not self.slant else 3)
                     theta=r.uniform(-2.6,2.6)*joins
                     mat=cv.getRotationMatrix2D((10+w/2,31),theta,1+swell+r.uniform(-.035,.035)*joins)
@@ -116,4 +127,3 @@ class Capitals:
         im=Image.new('RGBA',alpha.size,(31,27,30,0))
         im.putalpha(alpha)
         return im.resize(tuple(max(1,round(n*size/30)) for n in im.size),Image.Resampling.LANCZOS)
-

@@ -1,4 +1,4 @@
-﻿from project import *
+from project import *
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 from PIL import ImageTk
@@ -22,7 +22,8 @@ def read_state(book):
         backup=dest.parent/'Zalohy'/(dest.stem+time.strftime('-%Y-%m-%d.json'))
         if not backup.exists():atomic(backup,json.dumps(state,ensure_ascii=False,indent=2))
         return state
-    return dict(source=str(book.file),index=0,pages={},dated=False)
+    demo=book.file==BOOK and len(book.files)>10 and book.files[10]=='010.jpg'
+    return dict(source=str(book.file),index=10 if demo else 0,pages={'10':example()} if demo else {},dated=demo)
 def launch():
     file=Path(sys.argv[1]) if len(sys.argv)>1 else BOOK
     if len(sys.argv)==1 and recent_path().exists():

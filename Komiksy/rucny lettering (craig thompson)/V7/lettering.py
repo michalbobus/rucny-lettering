@@ -48,7 +48,7 @@ def tokens(word,r,join):
                 yield k
                 i+=n
                 break
-def mark_paths(k,base,mark,a,r):
+def mark_paths(k,base,mark,a,r,index=0):
     allp=np.concatenate(a)
     x0,x1=ends(a)
     y0=np.min(allp[:,1]-allp[:,2])
@@ -60,6 +60,17 @@ def mark_paths(k,base,mark,a,r):
     mid=(x0+x1)/2+r.uniform(-.75,.75)
     if base=='j':mid=x1-1.6
     top=min(y0-9,-36 if base.isupper() or base=='l' else -27)
+    if mark=='\u0301':
+        import sys
+        root=str(Path(__file__).resolve().parents[3]/'Aplikacia')
+        if root not in sys.path:sys.path.append(root)
+        import dlzne
+        if not dlzne.settings.get('legacy'):
+            center=float(np.median(allp[:,0])) if base=='i' else (x0+x1)/2
+            start,end=dlzne.axis('craig',base,index,center,top+5)
+            bend=(start+end)/2+[.15,r.uniform(-.35,.35)]
+            for _ in range(5):r.random()
+            return [path([start,bend,end],r.uniform(.89,1.1))]
     if mark=='\u0301':ps=[(-4,5),(.1,3.2),(5,0)]
     elif mark=='\u030c':ps=[(-5,0),(-.45,5),(5.4,-.3)]
     elif mark=='\u0302':ps=[(-5,5),(0,0),(5,4.6)]
@@ -102,7 +113,7 @@ def make_word(word,r,last,style,variant=None,log=None,details=None,joins=True,po
         for p in a:
             p[:,0]*=dx;p[:,1]*=dy
             p[:,2]*=pressure
-        m=mark_paths(k,base,acc[0] if acc else '',a,r)
+        m=mark_paths(k,base,acc[0] if acc else '',a,r,last.get(base,0))
         l,u=ends(a)
         if k in 'ďťľĽ':u=max(u,ends(m)[1])
         if pk:
@@ -112,6 +123,12 @@ def make_word(word,r,last,style,variant=None,log=None,details=None,joins=True,po
             x+=gap
             if k in "„“”":x+=1.2
         skew=lean+r.uniform(-.045,.045)+.042*math.sin(beat*.65)
+        if acc and acc[0]=='\u0301':
+            import dlzne
+            if not dlzne.settings.get('legacy'):
+                # Align to the top of the tilted body, without extrapolating across the gap.
+                body_top=min(float(np.min(p[:,1]-p[:,2])) for p in a)
+                m[0][:,0]-=skew*(body_top-m[0][0,1])
         for p in a+m:
             p[:,0]+=x-l-skew*p[:,1]
             p[:,1]+=off

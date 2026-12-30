@@ -1,9 +1,13 @@
-﻿from pathlib import Path
+from pathlib import Path
 from PIL import Image,ImageDraw,ImageOps
 import io,subprocess,zipfile,os,json,re,math,random,copy,functools,uuid
 from lettering import render,ud
 ROOT=Path(__file__).parent.resolve()
-BOOK=ROOT.parent.parent/'ukazky'/'bubliny.png'
+BOOK=ROOT.parents[2]/'ukazky'/'bubliny.png'
+metadata=ROOT.parent/'pismo.json'
+if metadata.is_file():
+    local=json.loads(metadata.read_text('utf-8-sig'))['albums'][0].get('file')
+    if local:BOOK=metadata.parent/local
 RAR=Path(r'C:\Program Files\WinRAR\UnRAR.exe')
 EXT=('.jpg','.jpeg','.png','.webp','.bmp','.tif','.tiff')
 def unpack(book,*opts):
@@ -36,6 +40,11 @@ class Book:
         with Image.open(io.BytesIO(data)) as img:return ImageOps.exif_transpose(img).convert('RGB')
 def block(rect,text='',**opts):
     return dict(dict(rect=list(rect),text=text,seed=random.randint(1,999999),size=26,gap=36,align='center',angle=0,wrap=True,joins=1.,mask='white',changes={}),**opts)
+def example():
+    txt=(ROOT/'strana09.txt').read_text('utf-8-sig').strip().split('\n\n')
+    return [block([178,202,614,736],txt[0],seed=29,size=27,gap=34,align='left',wrap=False,special=1),
+            block([704,197,1165,722],txt[1],seed=30,size=27,gap=34,align='left',wrap=False,special=2),
+            block([1090,1463,1160,1490],'KLIŠÉ',seed=86,size=15,wrap=False,special=3)]
 @functools.lru_cache(maxsize=3000)
 def measure(word):
     return max(3,render(word,417,27).width-10)

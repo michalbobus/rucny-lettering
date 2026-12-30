@@ -1,0 +1,32 @@
+[
+  {
+    "id": "loisel",
+    "text": "Čo počuješ v diaľke?",
+    "seed": 19,
+    "size": 30,
+    "box": [
+      330,
+      155
+    ]
+  },
+  {
+    "id": "valles",
+    "text": "Čo počuješ v diaľke?",
+    "seed": 19,
+    "size": 30,
+    "box": [
+      330,
+      155
+    ]
+  },
+  {
+    "id": "craig",
+    "text": "Čo počuješ v diaľke?",
+    "seed": 19,
+    "size": 30,
+    "box": [
+      330,
+      155
+    ]
+  }
+]

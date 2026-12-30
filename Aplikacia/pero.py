@@ -67,6 +67,8 @@ def manual(formula,radius,dx=0):
 
 class Pen:
     def __init__(self,path,slant):
+        import dlzne
+        self.key=dlzne.profile(path)
         self.slant=slant
         self.dot=dot_profile(path)
         self.bank={}
@@ -120,6 +122,11 @@ class Pen:
                         strokes+=manual('0,27 0,28',2.05 if self.slant else 1.85,float(tip[0]))
                     for m in acc:
                         if m not in marks:raise ValueError('Chýba diakritika '+base)
+                        import dlzne
+                        if m=='\u0301' and not dlzne.settings.get('legacy'):
+                            line=dlzne.axis(self.key,base,last.get(base,0),center-5*self.slant,-5)
+                            strokes.append(np.column_stack((line,[1.45 if self.slant else 1.32]*2)))
+                            continue
                         strokes+=manual(marks[m],1.45 if self.slant else 1.32,center)
                     theta=math.radians(rng.uniform(-2.6,2.6)*joins)
                     scale=1+swell+rng.uniform(-.035,.035)*joins

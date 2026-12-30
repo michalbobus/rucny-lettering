@@ -1,4 +1,4 @@
-# Ručný lettering
+# Ručný lettering a vektorové fonty
 
 Desktopová aplikácia na slovenský komiksový lettering. Kliknite medzi písmená a píšte priamo vo výslednom rukopise. Písmená menia tvar, sklon aj rozstupy podľa susedných znakov. Rovnaký text si môžete vyskúšať vo viacerých štýloch.
 
@@ -32,6 +32,12 @@ python app.py
 ```
 
 Vo Windows môžete po inštalácii použiť aj **Spustit.cmd**. Aplikácia pracuje lokálne. Zdrojové komiksy nie sú súčasťou repozitára.
+
+## Horné karty
+
+Medzi ručným letteringom a vektorovými fontmi prepínajte cez **Ctrl+1** a **Ctrl+2**. V karte fontov otvorte vlastný hárok písmen, upravte obrysy, diakritiku a rozstupy. Hrúbku, šírku a sklon porovnajte so základnou kresbou, uložte si profil a exportujte TTF. [Návod na editor fontov](Aplikacia/FONTY.md)
+
+Repozitár obsahuje prenosné profily, modely rukopisov a ukážky. Lokálne albumy, herné textúry, vygenerované fonty, verzie projektov a osobné nastavenia sa do Gitu nepridávajú. Na prácu bez albumov použite tlačidlo **Vyskúšať na bublinách**. Voliteľný lokálny súbor `pismo.json` v priečinku autora má prednosť pred verejným `profil.json`.
 
 ## Vyskúšajte si sadzbu
 
