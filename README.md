@@ -33,6 +33,19 @@ python app.py
 
 Vo Windows môžete po inštalácii použiť aj **Spustit.cmd**. Aplikácia pracuje lokálne. Zdrojové komiksy nie sú súčasťou repozitára.
 
+### Odkaz v ponuke Štart vo Windows
+
+Ak chcete vlastnú ikonu na paneli úloh aj v ponuke Štart, po inštalácii závislostí spustite v PowerShelli z hlavného priečinka tieto príkazy. Zostavenie spúšťača vyžaduje kompilátor .NET Framework 4 v systéme Windows.
+
+```powershell
+Push-Location Aplikacia\Start
+.\Ikona.ps1
+Pop-Location
+python Aplikacia\registracia.py
+```
+
+Skript vytvorí odkaz v priečinku projektu aj v ponuke Štart aktuálneho používateľa. Pripnite položku **Ručný lettering** zo zoznamu aplikácií. Po presune projektu skontrolujte cieľ starého odkazu. Ak smeruje do iného priečinka, skript ho z bezpečnostných dôvodov neprepíše.
+
 ## Horné karty
 
 Medzi ručným letteringom a vektorovými fontmi prepínajte cez **Ctrl+1** a **Ctrl+2**. V karte fontov otvorte vlastný hárok písmen, upravte obrysy, diakritiku a rozstupy. Hrúbku, šírku a sklon porovnajte so základnou kresbou, uložte si profil a exportujte TTF. [Návod na editor fontov](Aplikacia/FONTY.md)

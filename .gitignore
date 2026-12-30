@@ -42,9 +42,12 @@ Thumbs.db
 /Aplikacia/*.png
 /Aplikacia/Atelier/*.json
 /Aplikacia/Atelier/*.png
+/Aplikacia/Atelier/*.jpg
+/Aplikacia/Atelier/*.jpeg
 /Aplikacia/Pero/*.png
 /Aplikacia/Pero/*.json
 /Aplikacia/Rytmus/*.png
+/Aplikacia/Rytmus/vysledky.json
 /Aplikacia/FONTY_TESTY.md
 /Aplikacia/ATELIER.md
 /Aplikacia/PERO.md
